@@ -1,0 +1,6 @@
+{
+  "name": "StreamPlay Mobile",
+  "description": "A modern video player for local and online streaming with gesture controls, playlists, and offline mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
